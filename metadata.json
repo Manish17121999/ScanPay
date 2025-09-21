@@ -1,0 +1,7 @@
+{
+  "name": "UPI Face Pay",
+  "description": "A conceptual application demonstrating a UPI payment flow using facial recognition instead of QR codes. Users can simulate scanning their face, entering an amount and PIN to complete a transaction.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
